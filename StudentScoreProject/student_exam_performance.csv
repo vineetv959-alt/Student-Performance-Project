@@ -1,0 +1,101 @@
+Student_ID,Gender,Parental_Education,Study_Hours_Per_Week,Attendance_Percentage,Previous_Score,Sleep_Hours,Internet_Access,Extracurricular_Activities,Final_Exam_Score,Pass_Fail
+1,Male,Bachelor,25,67,41,7,Yes,Yes,43.4,Pass
+2,Female,High School,33,94,45,9,Yes,Yes,49.8,Pass
+3,Male,PhD,21,98,41,9,Yes,No,48.8,Pass
+4,Female,Master,30,60,88,6,No,Yes,47.6,Pass
+5,Female,High School,29,81,46,5,No,No,43.1,Pass
+6,Male,PhD,30,62,86,8,Yes,No,56.2,Pass
+7,Male,High School,24,83,76,6,Yes,No,56.3,Pass
+8,Female,Master,32,74,95,5,No,No,50.3,Pass
+9,Male,Bachelor,16,73,82,7,Yes,Yes,50.3,Pass
+10,Male,Master,13,100,84,9,Yes,Yes,61.3,Pass
+11,Male,Bachelor,30,80,65,7,No,Yes,51.6,Pass
+12,Male,Bachelor,17,89,49,7,No,No,47.0,Pass
+13,Female,High School,17,83,54,6,Yes,Yes,41.7,Pass
+14,Female,PhD,10,87,78,5,No,No,50.7,Pass
+15,Female,Master,32,60,83,5,Yes,No,48.8,Pass
+16,Male,High School,19,60,86,7,No,Yes,44.3,Pass
+17,Male,Master,29,70,74,9,No,Yes,47.8,Pass
+18,Male,High School,16,79,55,5,Yes,No,45.3,Pass
+19,Male,PhD,29,94,89,6,Yes,No,58.7,Pass
+20,Male,Master,24,87,53,9,No,No,46.8,Pass
+21,Male,High School,21,88,47,6,No,Yes,44.7,Pass
+22,Male,High School,12,97,54,5,Yes,Yes,50.0,Pass
+23,Male,Master,32,81,44,9,No,Yes,47.8,Pass
+24,Male,PhD,28,96,76,8,No,Yes,52.6,Pass
+25,Female,PhD,26,87,62,8,Yes,Yes,48.1,Pass
+26,Male,Bachelor,28,81,91,5,Yes,No,51.3,Pass
+27,Male,PhD,10,77,69,6,Yes,Yes,47.2,Pass
+28,Male,PhD,22,60,45,6,No,No,35.0,Fail
+29,Male,PhD,17,63,50,8,No,No,36.4,Fail
+30,Male,Bachelor,27,95,82,8,No,Yes,62.3,Pass
+31,Male,High School,23,94,43,7,No,Yes,41.2,Pass
+32,Male,High School,21,65,94,6,Yes,No,47.3,Pass
+33,Male,High School,33,96,55,9,No,No,56.8,Pass
+34,Female,Bachelor,11,80,55,7,No,No,39.1,Fail
+35,Male,High School,29,64,40,8,Yes,No,37.9,Fail
+36,Female,Bachelor,16,64,55,7,No,No,39.9,Fail
+37,Female,High School,30,93,40,9,Yes,No,45.2,Pass
+38,Female,Bachelor,8,95,49,7,No,Yes,45.0,Pass
+39,Female,High School,32,76,72,8,Yes,No,56.3,Pass
+40,Female,Bachelor,6,60,61,6,No,No,36.3,Fail
+41,Male,Master,8,64,84,6,Yes,No,41.0,Pass
+42,Female,Bachelor,14,83,90,5,Yes,Yes,50.9,Pass
+43,Male,Bachelor,22,86,79,6,Yes,No,47.5,Pass
+44,Male,Master,28,81,90,8,Yes,Yes,57.5,Pass
+45,Female,Master,6,90,54,6,No,Yes,39.0,Fail
+46,Female,High School,26,72,65,7,No,No,47.3,Pass
+47,Male,Master,17,94,61,5,Yes,No,42.5,Pass
+48,Female,High School,24,87,62,7,No,Yes,46.6,Pass
+49,Male,Master,27,87,40,9,No,Yes,50.8,Pass
+50,Male,Master,34,81,79,7,No,No,51.9,Pass
+51,Male,PhD,27,78,75,6,No,Yes,51.4,Pass
+52,Female,Master,14,85,75,5,Yes,No,50.7,Pass
+53,Female,Bachelor,24,80,69,8,No,Yes,51.8,Pass
+54,Female,High School,14,92,82,9,Yes,No,52.1,Pass
+55,Male,PhD,11,69,41,5,Yes,No,35.0,Fail
+56,Female,PhD,25,96,52,8,Yes,Yes,53.2,Pass
+57,Male,Bachelor,5,66,89,8,No,Yes,47.4,Pass
+58,Female,Master,34,67,69,6,No,No,50.4,Pass
+59,Female,Master,22,88,50,8,Yes,No,50.0,Pass
+60,Female,PhD,21,91,80,6,Yes,No,50.7,Pass
+61,Male,Bachelor,15,80,74,5,Yes,No,48.7,Pass
+62,Female,Master,27,73,44,8,No,No,37.7,Fail
+63,Male,PhD,31,86,64,9,No,Yes,57.6,Pass
+64,Male,PhD,14,84,94,8,Yes,No,54.5,Pass
+65,Male,PhD,5,84,61,8,Yes,Yes,49.7,Pass
+66,Male,PhD,23,96,82,5,Yes,No,51.3,Pass
+67,Female,Master,13,84,60,6,No,No,40.4,Pass
+68,Female,High School,35,86,56,5,Yes,No,46.5,Pass
+69,Male,Bachelor,7,62,88,5,Yes,Yes,42.7,Pass
+70,Female,Master,20,67,76,6,No,Yes,47.2,Pass
+71,Female,High School,35,67,89,6,Yes,No,55.0,Pass
+72,Male,Bachelor,34,84,65,6,Yes,No,55.2,Pass
+73,Male,Master,24,67,90,9,No,No,48.0,Pass
+74,Female,High School,25,81,40,8,No,No,43.6,Pass
+75,Female,Bachelor,31,89,85,6,No,No,54.7,Pass
+76,Male,High School,31,97,57,7,No,No,48.2,Pass
+77,Female,High School,19,96,79,8,No,No,50.4,Pass
+78,Female,Master,11,82,91,7,No,Yes,51.8,Pass
+79,Female,Bachelor,11,65,55,8,No,No,38.0,Fail
+80,Female,Bachelor,5,65,58,6,No,No,35.5,Fail
+81,Female,Master,21,82,67,9,No,No,47.1,Pass
+82,Female,High School,12,67,86,6,Yes,Yes,45.4,Pass
+83,Female,High School,20,77,86,9,Yes,No,51.6,Pass
+84,Male,Master,10,79,40,9,Yes,Yes,42.2,Pass
+85,Male,High School,27,68,80,8,No,No,49.8,Pass
+86,Female,High School,15,71,43,7,Yes,No,38.9,Fail
+87,Male,Bachelor,23,100,83,5,No,Yes,60.0,Pass
+88,Male,PhD,8,95,88,8,No,No,50.5,Pass
+89,Male,High School,23,87,59,9,Yes,Yes,49.5,Pass
+90,Male,Bachelor,7,70,55,6,Yes,No,38.0,Fail
+91,Male,Master,24,90,58,5,No,No,41.3,Pass
+92,Male,PhD,12,76,90,9,Yes,Yes,55.5,Pass
+93,Male,High School,34,77,92,6,Yes,No,57.9,Pass
+94,Male,PhD,31,96,58,8,No,No,56.1,Pass
+95,Male,High School,21,94,71,8,No,No,52.8,Pass
+96,Male,Master,5,65,54,9,Yes,Yes,40.4,Pass
+97,Female,PhD,25,88,57,6,Yes,No,46.5,Pass
+98,Male,Master,15,80,82,5,No,No,44.8,Pass
+99,Male,PhD,35,85,92,9,Yes,No,59.3,Pass
+100,Male,PhD,8,85,95,9,No,Yes,51.2,Pass
